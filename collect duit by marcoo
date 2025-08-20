@@ -1,0 +1,74 @@
+ local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 1")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5) 
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 2")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5) 
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 3")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 4")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5) 
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 5")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5) 
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 6")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 7")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5) 
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 8")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5) 
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 9")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 10")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+local args = {
+	workspace:WaitForChild("RadarTargets"):WaitForChild("peti 11 Hard")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+ workspace:WaitForChild("RadarTargets"):WaitForChild("peti 12 Hard")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+workspace:WaitForChild("RadarTargets"):WaitForChild("peti 13 Hard")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+workspace:WaitForChild("RadarTargets"):WaitForChild("peti 14 Hard")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+workspace:WaitForChild("RadarTargets"):WaitForChild("peti 15 Hard")
+}
+game:GetService("ReplicatedStorage"):WaitForChild("RemoteEvents"):WaitForChild("ClaimChest"):FireServer(unpack(args))
+wait(0.5)
+
+ 
+
